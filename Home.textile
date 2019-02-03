@@ -30,5 +30,6 @@ Task 3: Tic tac toe game has theme has been created using an HTML and style shee
 Html code:https://github.com/kkr45/WEB/blob/master/ICP1/TASK3/tic-tac-toe.html
 CSS file:https://github.com/kkr45/WEB/blob/master/ICP1/TASK3/tic-tac-toe.css
 Output Image:https://github.com/kkr45/WEB/blob/master/ICP1/TASK3/tic-tac-toe.html
+!https://github.com/kkr45/WEB/blob/master/ICP1/TASK3/tictactoe-pic.png!
 
 
