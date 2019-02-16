@@ -45,10 +45,6 @@ the drop down menu which also redirects to courses when an option is selected:
 
 ![dropdown](https://github.com/Bhavaz/web-programming-/blob/master/LAB1/Output/dropdown%20menu.png) 
 
-when we click on my orders orders page is redirected.
-
-![ord'](https://github.com/Bhavaz/web-programming-/blob/master/LAB1/Output/Orders.png)
-
 OUTPUT code
 
 basic home page
